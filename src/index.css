@@ -1,0 +1,98 @@
+/* ===========================
+   Global Reset
+=========================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   Smooth Scrolling
+=========================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===========================
+   Body
+=========================== */
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  background: #fffaf2;
+  color: #4d2834;
+
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.6;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===========================
+   Images
+=========================== */
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ===========================
+   Links
+=========================== */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* ===========================
+   Headings
+=========================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+}
+
+/* ===========================
+   Selection Color
+=========================== */
+
+::selection {
+  background: #b88a35;
+  color: white;
+}
